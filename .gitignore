@@ -1,0 +1,7 @@
+*.pdf
+*.PDF
+*.csv
+*.xlsx
+*.json
+*.ipynb_checkpoints/
+.DS_Store
